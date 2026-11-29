@@ -1,8 +1,8 @@
 # Paired CTNet and GRN evaluation
 
-Reproducibility materials for *Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG*.
+Reproducibility materials for *Global Response Normalization in a Convolutional Transformer Network for Cross-Session Motor Imagery EEG*.
 
-[Download the evidence archive](ctnet-grn-review-evidence.zip) and verify its SHA-256 checksum before extracting it.
+[Download the evidence archive](ctnet-grn-review-evidence.zip) and verify its [SHA-256 checksum](SHA256SUMS) before extracting it. The manuscript cites [commit 15a334e25c23](https://github.com/ChiShengChen/ctnet-grn-embc-evidence/tree/15a334e25c2359fbe8ff1c00d324f897a28eb213) as the fixed evidence revision.
 
 ```sh
 sha256sum -c SHA256SUMS
